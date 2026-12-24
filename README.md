@@ -9,6 +9,41 @@ This repo already includes:
 - local development, build, test, and formatting scripts
 - GitHub Actions for CI and GitHub Pages deployment
 
+## Preview
+
+![Sample article in dark mode, with the explorer, graph view, and table of contents](docs/screenshots/overview-dark.webp)
+
+<details>
+<summary>More screenshots</summary>
+
+### Light mode
+
+![The same article in light mode](docs/screenshots/overview-light.webp)
+
+### Headings and lists
+
+![All six heading levels with quotes, tasks, and lists](docs/screenshots/headings-and-lists.webp)
+
+### Images and callouts
+
+![A resized image embed, a caption, and several callout types](docs/screenshots/images-and-callouts.webp)
+
+### Code, math, and diagrams
+
+![A table, an equation, a highlighted code block, and a flowchart](docs/screenshots/code-math-and-diagrams.webp)
+
+### Embeds and footnotes
+
+![An embedded note block, footnotes, and the footer](docs/screenshots/embeds-and-footnotes.webp)
+
+### Mobile
+
+<img src="docs/screenshots/mobile-dark.webp" alt="The sample article on a phone-sized screen" width="320">
+
+</details>
+
+The screenshots show [`content/showcase/theme-sampler.md`](content/showcase/theme-sampler.md), a sample article written for this demo.
+
 ## Quick Start
 
 ```bash
