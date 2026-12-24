@@ -10,6 +10,7 @@ This vault is seeded with a few intentionally cross-linked notes so you can insp
 
 ## Start Here
 
+- [[showcase/theme-sampler|Field Guide to the Night Sky]]: a sample article with every heading level, text style, callout, and image embed on one page
 - [[showcase/markdown-playground|Markdown Playground]]: callouts, lists, tables, tasks, footnotes, highlights, comments, block references
 - [[showcase/technical-demo|Technical Demo]]: syntax highlighting, math, Mermaid, and inline HTML
 - [[showcase/knowledge-graph|Knowledge Graph Demo]]: backlinks, aliases, transclusions, breadcrumbs, and graph population
