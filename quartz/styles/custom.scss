@@ -35,10 +35,9 @@
   --embed-surface: color-mix(in srgb, var(--lightgray) 88%, white 12%);
   --embed-border: rgba(16, 15, 15, 0.6);
   --embed-glow: rgba(16, 15, 15, 0.14);
-  --page-accent-glow: rgba(140, 40, 40, 0.05);
-  --page-gradient-start: #fff8f6;
-  --page-gradient-mid: #fffcf0;
-  --page-gradient-end: #f4ece8;
+  --page-background:
+    radial-gradient(circle at top left, rgba(140, 40, 40, 0.05), transparent 32%),
+    linear-gradient(180deg, #fff8f6 0%, #fffcf0 45%, #f4ece8 100%);
 }
 
 :root[saved-theme="dark"] {
@@ -66,21 +65,11 @@
   --embed-surface: color-mix(in srgb, var(--lightgray) 56%, var(--light) 44%);
   --embed-border: rgba(255, 252, 240, 0.68);
   --embed-glow: rgba(255, 252, 240, 0.16);
-  --page-accent-glow: rgba(129, 45, 0, 0.08);
-  --page-gradient-start: #161010;
-  --page-gradient-mid: #100f0f;
-  --page-gradient-end: #050505;
+  --page-background: #100e0f;
 }
 
 body {
-  background:
-    radial-gradient(circle at top left, var(--page-accent-glow), transparent 32%),
-    linear-gradient(
-      180deg,
-      var(--page-gradient-start) 0%,
-      var(--page-gradient-mid) 45%,
-      var(--page-gradient-end) 100%
-    );
+  background: var(--page-background);
 }
 
 .page {
